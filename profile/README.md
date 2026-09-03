@@ -8,6 +8,7 @@ These are the currently available projects:
 
 - [2025](https://github.com/GaSTC-Programming-Competition/pc2025)
 - [2026](https://github.com/GaSTC-Programming-Competition/pc2026)
+- [2027](https://github.com/GaSTC-Programming-Competition/pc2027)
 
 ## Challenge Contribution Guidelines
 
